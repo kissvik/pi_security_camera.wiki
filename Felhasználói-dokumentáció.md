@@ -1,4 +1,4 @@
-A PI Security Camera egy python nyelven írt, Raspberry PI-re készített biztonsági kamera, amely képes a kamera képének valós idejű streamésére, valamint  mozgás érzékelésre, és arról való értesítés küldésére.
+A PI Security Camera egy python nyelven írt, Raspberry PI-re készített biztonsági kamera, amely képes a kamera képének valós idejű stream-elésére, valamint  mozgás érzékelésre, és arról való értesítés küldésére.
  
 A kamera amennyiben mozgást észlel, a mozgást tartalmazó képkockát e-mail üzenetben megküldi a felhasználó részére. Két e-mail küldés között minimum 60 másodpercnek kell eltelnie. 
 
