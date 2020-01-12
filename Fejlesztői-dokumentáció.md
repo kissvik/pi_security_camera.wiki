@@ -42,7 +42,7 @@ Minimum terület (pixelben) amely esetén mozgást érzékel a szoftver. (Kisebb
 A szoftvert futtató eszköz IP címe és port száma.
 
 ### mail.py:
-A fájl az mozgás érzékelés esetén a mozgásról szóló értesítést kiegészítve az aktuális képkockával küldi meg a felhasználó részére e-mail üzenet formájában. A fájl a gmail levelező rendszerét használja, így gmail-hez tartozó e-mail címekkel kompabilitis.  
+A fájl a mozgás érzékelés esetén a mozgásról szóló értesítést kiegészítve az aktuális képkockával küldi meg a felhasználó részére e-mail üzenet formájában. A fájl a gmail levelező rendszerét használja, így gmail-hez tartozó e-mail címekkel kompabilitis.  
 
 ```python
 
