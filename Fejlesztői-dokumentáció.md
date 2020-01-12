@@ -7,6 +7,6 @@ Egy biztonsági kamera létrehozása amely alkalmas arra, hogy a kamera élő k�
 * Sandsik Ultra 32 GB memóriakártya
 
 ## Szoftver:
-*Raspbian Buster operációs rendszer (release: 2019-09-26)
-*OpenCV 4.1.1
-*Python 3.7
+* Raspbian Buster operációs rendszer (release: 2019-09-26)
+* OpenCV 4.1.1
+* Python 3.7
